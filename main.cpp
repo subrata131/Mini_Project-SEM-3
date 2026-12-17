@@ -1,8 +1,4 @@
-/*
- * Digital Ultrasonic Distance Meter with 7-Segment Output
- * HC-SR04 ultrasonic sensor + TM1637 4-digit 7-segment display on Arduino UNO
- * Computer Organization & Architecture (BTS30101), Brainware University
- */
+
 #include <Arduino.h>
 #include <TM1637Display.h>
 
